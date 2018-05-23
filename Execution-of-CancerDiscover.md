@@ -1,4 +1,3 @@
-### Execution of Pipeline
 The first step of the pipeline is to place your raw `CEL` file data into the `DataFiles` directory.
 
 In the `DataFiles` directory you will need to create a two-column `csv` (comma separated file) called *"sampleList.txt"* where the first column will have the name of each `CEL` file, and the second column will have the class label (e.g., normal, tumor) associated with that sample.
